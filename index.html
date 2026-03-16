@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raktim Nayek — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;600;700&family=Cabinet+Grotesk:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">RAKTIM<span>.DEV</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Available for work</div>
+      <h1 class="hero-name">RAKTIM<br/><span>NAYEK</span></h1>
+      <p class="hero-role">Web Developer <span class="divider">×</span> Creative Thinker</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-inner">
+      <div class="label-tag">— WHO I AM</div>
+      <h2 class="section-title">About <span>Me</span></h2>
+      <p class="section-text">
+        I'm a passionate developer who loves building beautiful,
+        functional websites. I enjoy turning ideas into real digital experiences
+        that look great and work even better.
+      </p>
+      <div class="about-stats">
+        <div class="stat"><span>3+</span><p>Projects</p></div>
+        <div class="stat"><span>2+</span><p>Languages</p></div>
+        <div class="stat"><span>∞</span><p>Curiosity</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="section-inner">
+      <div class="label-tag">— WHAT I KNOW</div>
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card s1">HTML</div>
+        <div class="skill-card s2">CSS</div>
+        <div class="skill-card s3">JavaScript</div>
+        <div class="skill-card s4">C++</div>
+        <div class="skill-card s5">Git & GitHub</div>
+        <div class="skill-card s6">Problem Solving</div>
+        <div class="skill-card s7">Responsive Design</div>
+        <div class="skill-card s8">DSA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-inner">
+      <div class="label-tag">— WHAT I BUILT</div>
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card pc1">
+          <div class="card-glow"></div>
+          <span class="project-tag">C++</span>
+          <h3>C++ Programs</h3>
+          <p>A collection of C++ programs covering basics, functions, loops, OOP and more.</p>
+          <a href="projects/cpp.html" class="btn-card">View Projects →</a>
+        </div>
+
+        <div class="project-card pc2">
+          <div class="card-glow"></div>
+          <span class="project-tag">DSA</span>
+          <h3>Data Structures & Algorithms</h3>
+          <p>Implementations of arrays, linked lists, stacks, queues, sorting and searching.</p>
+          <a href="projects/dsa.html" class="btn-card">View Projects →</a>
+        </div>
+
+        <div class="project-card pc3">
+          <div class="card-glow"></div>
+          <span class="project-tag">Web</span>
+          <h3>My Portfolio Website</h3>
+          <p>This personal portfolio built with HTML, CSS and JavaScript from scratch.</p>
+          <span class="btn-card muted">This Page ✦</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner center">
+      <div class="label-tag">— GET IN TOUCH</div>
+      <h2 class="section-title">Let's <span>Talk</span></h2>
+      <p class="section-text">Have a project in mind? Let's build something amazing together!</p>
+<div class="email-list">
+  <div class="email-item" onclick="copyEmail('nayekraktim@gmail.com', this)">
+    <span>✉</span> nayekraktim@gmail.com <small>click to copy</small>
+  </div>
+  <div class="email-item" onclick="copyEmail('raktimnayek39@gmail.com', this)">
+    <span>✉</span> raktimnayek39@gmail.com <small>click to copy</small>
+  </div>
+  <div class="email-item" onclick="copyEmail('raktimnayek360@gmail.com', this)">
+    <span>✉</span> raktimnayek360@gmail.com <small>click to copy</small>
+  </div>
+</div>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">RAKTIM.DEV</span>
+      <p>Made with ❤️ by Raktim Nayek</p>
+      <a href="https://github.com/Rak-tim">GitHub ↗</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
